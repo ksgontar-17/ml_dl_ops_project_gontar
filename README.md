@@ -1,2 +1,25 @@
-# ml_dl_ops_project_gontar
-ML/DL Ops course project
+# ML/DL Ops Project
+## Описание проекта
+Данный проект выполняется в рамках дисциплины ML/DL Ops. Цель проекта - разработать воспроизводимый ML-пайплайн, включающий загрузку данных из S3, обучение модели машинного обучения, сохранение обученной модели и создание API для получения предсказаний.
+
+## Данные
+Исходный датасет хранится в S3-совместимом объектном хранилище.
+- Bucket: `mlops26-course-bucket`
+- Файл с данными: `prepared/train.csv`
+
+## Структура проекта
+```text
+ml_dl_ops_project_gontar/
+├── notebooks/
+├── source/
+├── artifacts/
+├── .gitignore
+└── README.md
+```
+
+## Настройка доступа к S3
+Для подключения к S3 используются переменные окружения:
+- `AWS_ACCESS_KEY_ID`
+- `AWS_SECRET_ACCESS_KEY`
+- `S3_BUCKET`
+- `S3_KEY`
