@@ -227,3 +227,7 @@ __marimo__/
 !.env.example
 artifacts/*.pkl
 *.log
+
+
+data/
+secretkeys.py
